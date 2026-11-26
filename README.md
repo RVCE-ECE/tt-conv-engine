@@ -10,7 +10,7 @@ y[n] = sum_{k=0}^{7} h[k] * x[n-k]
 
 The 8 coefficients `h[k]` are loaded at run time, so the same chip can implement any 8-tap filter: low-pass, high-pass, differentiator or matched filter. Samples, coefficients and outputs are all signed 8-bit. This structure is the building block behind FIR filtering, correlation and radar pulse compression.
 
-**Authors:** Nikhil A E, Monisha S, Navya K J, Poornachandra B R and Shylashree N, RV College of Engineering.
+**Authors:** Nikhil A E, Monisha S, Navya K J, Poornachandra B R and Eleena Mohapatra, RV College of Engineering.
 
 - Full datasheet: [docs/info.md](docs/info.md)
 - RTL: [src/](src)
